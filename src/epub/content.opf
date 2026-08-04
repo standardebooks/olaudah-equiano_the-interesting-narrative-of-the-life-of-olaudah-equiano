@@ -45,7 +45,7 @@
 		<meta property="term" refines="#subject-3">Unknown</meta>
 		<meta property="schema:genre">Memoir</meta>
 		<meta property="schema:genre">Nonfiction</meta>
-		<dc:abstract>An autobiography of an ex-slave in the mid 1700s.</dc:abstract>
+		<meta property="schema:abstract">An autobiography of an ex-slave in the mid 1700s.</meta>
 		<dc:description>
 			&lt;p&gt;In the mid 1700s, around the age of eleven, &lt;a href="https://standardebooks.org/ebooks/olaudah-equiano"&gt;Olaudah Equiano&lt;/a&gt; and his sister were kidnapped from their village in equatorial Africa and sold to slavers. Within a year he was aboard a European slave ship on his way to the Caribbean. &lt;i&gt;The Interesting Narrative of the Life of Olaudah Equiano, or Gustavus Vassa, the African&lt;/i&gt; was published by the author in 1789 and is part adventure story, part treatise on the corrupting power of slavery, and part tract about the transformative powers of Christianity.&lt;/p&gt;
 			&lt;p&gt;Equiano’s story takes him from Africa to the Americas, back across the Atlantic to England, into the Mediterranean, and even north to the ice packs, on a mission to discover the North-East passage. He fights the French in the Seven Year’s War, is a mate and merchant in the West Indies, and eventually becomes a freedman based in London.&lt;/p&gt;
